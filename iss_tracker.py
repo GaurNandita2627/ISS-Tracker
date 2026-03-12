@@ -1,6 +1,6 @@
 """
 ISS LIVE TRACKER PROJECT
-Author: Your Name
+Author: Nandita Gaur
 Course: BCA
 Features:
 - Live ISS Location
